@@ -7,6 +7,10 @@ API REST de **Student Buddy**, una app móvil de estudio: pegas un tema, Gemini 
 - API en producción: <https://backendstudentbuddy.onrender.com/health> (nivel gratuito: la primera petición tras un rato sin uso puede tardar)
 - App móvil: [FrontendStudentBuddy](https://github.com/Dage10/FrontendStudentBuddy)
 
+## Descargar APK
+Prueba Student Buddy en tu dispositivo Android:
+[Descargar APK](https://drive.google.com/drive/folders/1diT5K60Yppi5LTLNGEF3HpW372JCMUoz?usp=sharing)
+
 ## Capturas de pantalla
 
 <p align="center">
