@@ -7,6 +7,10 @@ REST API for **Student Buddy**, a mobile study app: paste a topic, get a simple 
 - Live API: <https://backendstudentbuddy.onrender.com/health> (free tier: the first request after a period of inactivity can be slow)
 - Mobile app: [FrontendStudentBuddy](https://github.com/Dage10/FrontendStudentBuddy)
 
+## Download APK
+Try Student Buddy on your Android device:
+[Download APK](https://drive.google.com/drive/folders/1diT5K60Yppi5LTLNGEF3HpW372JCMUoz?usp=sharing)
+
 ## Screenshots
 
 <p align="center">
