@@ -116,7 +116,7 @@ Las rutas con autenticación esperan `Authorization: Bearer <accessToken>`. Los 
 
 - **Contraseñas:** argon2id; ninguna respuesta contiene el hash. El login da el mismo `401` con contraseña incorrecta y con usuario inexistente, y un hash falso mantiene un tiempo de respuesta parecido.
 - **Tokens:** HS256 con lista de algoritmos permitidos, caducidad de 7 días y secreto de al menos 32 caracteres.
-- **Propiedad de los datos:** toda consulta de sesiones o quizzes filtra por el usuario autenticado; los datos de otro usuario devuelven `404`.
+- **Propiedad de los datos:** el acceso al quiz comprueba que la sesión pertenece al usuario autenticado antes de devolver preguntas o aceptar respuestas. La actualización solo afecta a esa pregunta verificada que aún no se había contestado.
 - **Entrada:** esquemas Zod estrictos (se rechazan campos desconocidos), límite JSON de 16 kb y SQL siempre parametrizado.
 - **La salida de la IA no es fiable:** la respuesta de Gemini se valida con un esquema antes de guardarse, y el texto del usuario se delimita como material de estudio, no como instrucciones.
 - **Límites:** 30 peticiones por minuto en global, 10 en `/auth` y 5 en `POST /study`, por IP. Timeouts del servidor para cabeceras y petición.

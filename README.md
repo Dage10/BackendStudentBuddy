@@ -116,7 +116,7 @@ Authenticated routes expect `Authorization: Bearer <accessToken>`. Errors are ge
 
 - **Passwords:** argon2id; the response never contains the hash. Login returns the same `401` for a wrong password and an unknown user, and a dummy hash keeps response time similar.
 - **Tokens:** HS256 with an algorithm allow-list, 7-day expiry, secret of at least 32 characters.
-- **Ownership:** every query on sessions or quizzes filters by the authenticated user; another user's data returns `404`.
+- **Ownership:** quiz access checks that the session belongs to the authenticated user before returning questions or accepting an answer. The answer update only affects that verified, unanswered question.
 - **Input:** strict Zod schemas (unknown fields rejected), 16 kb JSON limit, SQL always parameterized.
 - **AI output is untrusted:** Gemini's response is validated against a schema before saving, and the user's text is delimited as study material, not instructions.
 - **Limits:** 30 requests per minute globally, 10 on `/auth`, 5 on `POST /study`, per IP. Server timeouts for headers and request.
