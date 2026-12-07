@@ -7,6 +7,28 @@ API REST de **Student Buddy**, una app móvil de estudio: pegas un tema, Gemini 
 - API en producción: <https://backendstudentbuddy.onrender.com/health> (nivel gratuito: la primera petición tras un rato sin uso puede tardar)
 - App móvil: [FrontendStudentBuddy](https://github.com/Dage10/FrontendStudentBuddy)
 
+## Capturas de pantalla
+
+<p align="center">
+  <a href="screenshots/landing.jpg"><img src="screenshots/landing.jpg" width="160" alt="Landing screen"></a>
+  <a href="screenshots/Home.jpg"><img src="screenshots/Home.jpg" width="160" alt="Home screen"></a>
+  <a href="screenshots/SignIn.jpg"><img src="screenshots/SignIn.jpg" width="160" alt="Sign-in screen"></a>
+  <a href="screenshots/SignIn_Error.jpg"><img src="screenshots/SignIn_Error.jpg" width="160" alt="Sign-in error"></a><br>
+  <a href="screenshots/SignUp.jpg"><img src="screenshots/SignUp.jpg" width="160" alt="Sign-up screen"></a>
+  <a href="screenshots/SignUp_Error.jpg"><img src="screenshots/SignUp_Error.jpg" width="160" alt="Sign-up error"></a>
+  <a href="screenshots/Study.jpg"><img src="screenshots/Study.jpg" width="160" alt="Study screen"></a>
+  <a href="screenshots/History.jpg"><img src="screenshots/History.jpg" width="160" alt="History screen"></a><br>
+  <a href="screenshots/History_No_Sessions.jpg"><img src="screenshots/History_No_Sessions.jpg" width="160" alt="Empty history"></a>
+  <a href="screenshots/HistoryDetail.jpg"><img src="screenshots/HistoryDetail.jpg" width="160" alt="History detail"></a>
+  <a href="screenshots/History_Detail_Completed_Quiz.jpg"><img src="screenshots/History_Detail_Completed_Quiz.jpg" width="160" alt="Completed quiz detail"></a>
+  <a href="screenshots/History_Finished_Quiz.jpg"><img src="screenshots/History_Finished_Quiz.jpg" width="160" alt="Finished quiz"></a><br>
+  <a href="screenshots/Quiz_Correct_Answer.jpg"><img src="screenshots/Quiz_Correct_Answer.jpg" width="160" alt="Correct answer"></a>
+  <a href="screenshots/Quiz_Wrong_Answer.jpg"><img src="screenshots/Quiz_Wrong_Answer.jpg" width="160" alt="Wrong answer"></a>
+  <a href="screenshots/QuizResult.jpg"><img src="screenshots/QuizResult.jpg" width="160" alt="Quiz result"></a>
+  <a href="screenshots/DeleteAccount.jpg"><img src="screenshots/DeleteAccount.jpg" width="160" alt="Delete account"></a><br>
+  <a href="screenshots/DeleteAccount_Incorrect_password.jpg"><img src="screenshots/DeleteAccount_Incorrect_password.jpg" width="160" alt="Incorrect password while deleting account"></a>
+</p>
+
 ## Funcionalidades
 
 - Registro e inicio de sesión con contraseñas hasheadas con argon2id y JWT firmados (caducan a los 7 días).
